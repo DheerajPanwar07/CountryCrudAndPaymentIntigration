@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="countrycrud.client/countrycrud.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="CountryCrud.Server/CountryCrud.Server.csproj" />
+</Solution>
